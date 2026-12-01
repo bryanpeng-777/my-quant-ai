@@ -28,8 +28,8 @@
           "dividend_yield": 0.3,
           "eps_growth_GAAP": -3.77,
           "eps_growth_Non_GAAP": 1.39,
-          "bogle_buying_desire_GAAP": 0.94,
-          "bogle_buying_desire_Non_GAAP": 2.33
+          "bogle_buying_desire_GAAP": -0.11,
+          "bogle_buying_desire_Non_GAAP": 1.28
         }
       ]
     },
@@ -54,8 +54,8 @@
           "dividend_yield": 0.04,
           "eps_growth_GAAP": 21.13,
           "eps_growth_Non_GAAP": 20.03,
-          "bogle_buying_desire_GAAP": 20.01,
-          "bogle_buying_desire_Non_GAAP": 18.91
+          "bogle_buying_desire_GAAP": 19.78,
+          "bogle_buying_desire_Non_GAAP": 18.68
         }
       ]
     },
@@ -79,8 +79,8 @@
           "dividend_yield": 0,
           "eps_growth_GAAP": -9.93,
           "eps_growth_Non_GAAP": -1.65,
-          "bogle_buying_desire_GAAP": -1.22,
-          "bogle_buying_desire_Non_GAAP": -1.22
+          "bogle_buying_desire_GAAP": -1.03,
+          "bogle_buying_desire_Non_GAAP": -1.03
         }
       ]
     },
@@ -104,8 +104,8 @@
           "dividend_yield": 0.45,
           "eps_growth_GAAP": 36.85,
           "eps_growth_Non_GAAP": 34.55,
-          "bogle_buying_desire_GAAP": 38.97,
-          "bogle_buying_desire_Non_GAAP": 36.67
+          "bogle_buying_desire_GAAP": 38.48,
+          "bogle_buying_desire_Non_GAAP": 36.18
         }
       ]
     },
@@ -120,8 +120,8 @@
           "dividend_yield": 1.1,
           "eps_growth_GAAP": 0.17,
           "eps_growth_Non_GAAP": 2.61,
-          "bogle_buying_desire_GAAP": 4.44,
-          "bogle_buying_desire_Non_GAAP": 6.88
+          "bogle_buying_desire_GAAP": 4.74,
+          "bogle_buying_desire_Non_GAAP": 7.18
         }
       ]
     },
@@ -136,8 +136,8 @@
           "dividend_yield": 1.53,
           "eps_growth_GAAP": 5.01,
           "eps_growth_Non_GAAP": 5.2,
-          "bogle_buying_desire_GAAP": 5.48,
-          "bogle_buying_desire_Non_GAAP": 5.67
+          "bogle_buying_desire_GAAP": 5.65,
+          "bogle_buying_desire_Non_GAAP": 5.84
         }
       ]
     },
@@ -161,8 +161,8 @@
           "dividend_yield": 0,
           "eps_growth_GAAP": 2.11,
           "eps_growth_Non_GAAP": 2.3,
-          "bogle_buying_desire_GAAP": 10.97,
-          "bogle_buying_desire_Non_GAAP": 11.16
+          "bogle_buying_desire_GAAP": 10.56,
+          "bogle_buying_desire_Non_GAAP": 10.75
         }
       ]
     }
