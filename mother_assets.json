@@ -1,6 +1,6 @@
 {
   "cash_balances": {
-    "US": 11243.48,
+    "US": 6955.48,
     "HK": 49284.41
   },
   "dividend_income": {
@@ -22,6 +22,16 @@
       "symbol": "0700",
       "quantity": 100,
       "purchase_price": 490
+    },
+    {
+      "symbol": "GOOGL",
+      "quantity": 10,
+      "purchase_price": 280
+    },
+    {
+      "symbol": "NVDA",
+      "quantity": 10,
+      "purchase_price": 148.8
     }
   ]
 }
