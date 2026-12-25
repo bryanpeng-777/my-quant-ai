@@ -1,0 +1,1900 @@
+{
+  "cached_at": "2026-12-02 01:01:48",
+  "news_days": 7,
+  "stocks": {
+    "usGOOGL": {
+      "name": "谷歌",
+      "news": [
+        {
+          "id": "nesSN20261202083226b6a510ef",
+          "time": "2026-12-02 08:31:39",
+          "title": "美国家长把谷歌告上法庭，要求禁止 Gemini 强制进入课堂",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202083226b6a510ef&s=b",
+          "src": "IT之家",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202085146a4c2f644",
+          "time": "2026-12-02 08:30:17",
+          "title": "14 天冷却期：硅谷给 AI 自进化踩下刹车，谷歌除外",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202085146a4c2f644&s=b",
+          "src": "赛博前瞻",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120208225594ebe45c",
+          "time": "2026-12-02 08:18:00",
+          "title": "手表筛高血压：谷歌论文登《自然》，49万小时数据训练，不充气不校准，灵敏度追平诊室袖带",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208225594ebe45c&s=b",
+          "src": "MedTech新视界",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN202612020820179750eb24",
+          "time": "2026-12-02 08:17:55",
+          "title": "重仓苹果、谷歌，对AI保持警惕的巴菲特，离开了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020820179750eb24&s=b",
+          "src": "腾讯科技",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202083942a7185ee4",
+          "time": "2026-12-02 08:07:00",
+          "title": "把撞到行人粘在车头？一个谷歌 2016 年的专利",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202083942a7185ee4&s=b",
+          "src": "芝能汽车",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202074157b6a501a9",
+          "time": "2026-12-02 07:29:49",
+          "title": "谷歌一日涨超7%，市值重回3.6万亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202074157b6a501a9&s=b",
+          "src": "科技江湖",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202072308a718488c",
+          "time": "2026-12-02 07:22:17",
+          "title": "谷歌搜索历史将新增AI训练退出开关",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202072308a718488c&s=b",
+          "src": "IT时代网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120207092694ebcf28",
+          "time": "2026-12-02 06:24:06",
+          "title": "谷歌推出全新开放模型CellGemma",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120207092694ebcf28&s=b",
+          "src": "格隆汇",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202052202a7182f22",
+          "time": "2026-12-02 05:19:16",
+          "title": "谷歌DeepMind开源CellGemma 可预测细胞药物反应",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202052202a7182f22&s=b",
+          "src": "IT时代网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202052905a7183031",
+          "time": "2026-12-02 05:19:10",
+          "title": "谷歌12月Android更新 手语转文字扩至更多机型",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202052905a7183031&s=b",
+          "src": "IT时代网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120204501598d49784",
+          "time": "2026-12-02 04:45:00",
+          "title": "谷歌单日蒸发5000亿，Anthropic拉响失控警报！MIT揭穿AI荒诞真相",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120204501598d49784&s=b",
+          "src": "图灵边界",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120202363598d47fe2",
+          "time": "2026-12-02 02:33:34",
+          "title": "谷歌内部文件：搜索将转型主动式个人知识代理",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120202363598d47fe2&s=b",
+          "src": "IT时代网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN202612020248349750a618",
+          "time": "2026-12-02 02:25:02",
+          "title": "谷歌基础设施负责人：公司预计将建立更多合作伙伴关系来销售其TPU芯片",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020248349750a618&s=b",
+          "src": "市场资讯",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202014211a7180719",
+          "time": "2026-12-02 01:42:11",
+          "title": "谷歌-A涨1.65% 股价突破300美元大关",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202014211a7180719&s=b",
+          "src": "市场透视",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120201404097509805",
+          "time": "2026-12-02 01:37:18",
+          "title": "谷歌Antigravity移除Gemini 4 Argon与3.8 Flash 重置配额",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120201404097509805&s=b",
+          "src": "IT时代网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261202012802a7180434",
+          "time": "2026-12-02 01:10:39",
+          "title": "谷歌首席人工智能基础设施技术官瓦赫达特：对2026年前景持乐",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202012802a7180434&s=b",
+          "src": "新浪财经",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120123375998d45583",
+          "time": "2026-12-01 23:34:08",
+          "title": "谷歌搜索推出Favorites功能 统一关注网站与创作者",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120123375998d45583&s=b",
+          "src": "IT时代网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120123282398d452dc",
+          "time": "2026-12-01 23:27:28",
+          "title": "民主党人敦促调查谷歌在学校推广人工智能的政策",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120123282398d452dc&s=b",
+          "src": "格隆汇",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120123330394eb6fda",
+          "time": "2026-12-01 23:07:15",
+          "title": "广发证券看好博通定制AI芯片业务前景 与谷歌合作有望延续至2031年 维持467美元目标价",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120123330394eb6fda&s=b",
+          "src": "智通财经",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201230823a717dfa1",
+          "time": "2026-12-01 23:00:00",
+          "title": "【汽车校友百校联盟】英伟达 + 谷歌双巨头官宣：800V 高压直流 CDU 全面切换电子屏蔽泵，2026H2 海外液冷开启规模化出货元年",
+          "url": "文后有福利",
+          "src": "0",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201230449a4c2727a",
+          "time": "2026-12-01 22:54:23",
+          "title": "AI自进化跑步机加速，硅谷大厂却开始讨论限速",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201230449a4c2727a&s=b",
+          "src": "ITBEAR科技资讯",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201230244a717de20",
+          "time": "2026-12-01 22:22:56",
+          "title": "谷歌Antigravity重置额度并明确外部调用规则",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201230244a717de20&s=b",
+          "src": "ITBEAR科技资讯",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120122152694eb587d",
+          "time": "2026-12-01 20:54:37",
+          "title": "被宣判死刑的Gemini，49天杀回来了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120122152694eb587d&s=b",
+          "src": "华胜商略",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120202150394eb9785",
+          "time": "2026-12-01 20:54:00",
+          "title": "谷歌AI4S放大招，Gemini 4叩门化学圣杯，31天打通合成新路线",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120202150394eb9785&s=b",
+          "src": "动脉网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201201011a717a27a",
+          "time": "2026-12-01 20:00:00",
+          "title": "互相猜忌的硅谷，又一起给 AI「自进化」喊刹车",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201201011a717a27a&s=b",
+          "src": "极客公园",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201193055a4c22976",
+          "time": "2026-12-01 19:26:47",
+          "title": "谷歌打造 AI 硬件制造及供应链能力",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201193055a4c22976&s=b",
+          "src": "链捕手",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201183553a7177f41",
+          "time": "2026-12-01 18:35:08",
+          "title": "Jefferies：谷歌Gemini Neon助力领跑大模型竞赛",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201183553a7177f41&s=b",
+          "src": "金吾资讯",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120121435994eb4dcc",
+          "time": "2026-12-01 18:24:19",
+          "title": "微软、亚马逊、谷歌等美国云巨头真实债务曝光！穆迪警示AI巨额支出带来信贷风险",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120121435994eb4dcc&s=b",
+          "src": "每日经济新闻",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120118364594eb06bc",
+          "time": "2026-12-01 18:17:51",
+          "title": "同一度电，有人算出 1 美元，有人算出 1000 美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120118364594eb06bc&s=b",
+          "src": "钛媒体",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120118245694eb01f7",
+          "time": "2026-12-01 17:54:19",
+          "title": "谷歌核心业务转型路线图曝光：从搜索引擎走向个人AI智能体",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120118245694eb01f7&s=b",
+          "src": "财联社",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120118212998d3e529",
+          "time": "2026-12-01 17:45:19",
+          "title": "从哈工大休学创业、谷歌工程师，到Kimi开发者关系负责人，穿“女仆装”出圈的技术大佬唐飞虎，去了Anthropic？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120118212998d3e529&s=b",
+          "src": "都市快报橙柿互动",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201195158a7179bc0",
+          "time": "2026-12-01 17:42:28",
+          "title": "亚洲最大单体 AI 数据中心动工",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201195158a7179bc0&s=b",
+          "src": "IDCInside",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201175315974ffd04",
+          "time": "2026-12-01 17:40:00",
+          "title": "谷歌上线搜索历史模型训练退出开关：保留历史记录同时退出生成式 AI 训练，全球分批推出",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201175315974ffd04&s=b",
+          "src": "艾瑞网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201172934b6a41b9f",
+          "time": "2026-12-01 17:27:00",
+          "title": "刚靠新模型赢回口碑，谷歌黑五搞促销就大翻车了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201172934b6a41b9f&s=b",
+          "src": "蓝字计划",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120201593397509be5",
+          "time": "2026-12-01 17:05:00",
+          "title": "谷歌推出开放模型CellGemma：可模拟药物对人体细胞的影响，辅助筛选癌症治疗方案",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120201593397509be5&s=b",
+          "src": "全天候科技",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120117024894eae362",
+          "time": "2026-12-01 17:02:46",
+          "title": "AI大事件汇总（12月01日）",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120117024894eae362&s=b",
+          "src": "JQman科技网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201165209a4c1ec11",
+          "time": "2026-12-01 16:37:49",
+          "title": "AI日报：阶跃星辰 Step 5 发布；Cursor 更名 Grok Build；火山引擎发布豆包语音合成模型Seed TTS3.0",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201165209a4c1ec11&s=b",
+          "src": "AIBase基地",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201152142a717336e",
+          "time": "2026-12-01 15:07:32",
+          "title": "谷歌12月4日起默认开启效果最大化广告图片提取功能",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201152142a717336e&s=b",
+          "src": "亿恩网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120115010394eab0c9",
+          "time": "2026-12-01 14:40:11",
+          "title": "AI参与模型迭代提速，Anthropic为何推迟预训练",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120115010394eab0c9&s=b",
+          "src": "ITBEAR科技资讯",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120114472894eaac2b",
+          "time": "2026-12-01 14:36:51",
+          "title": "谷歌将允许用户选择不将搜索历史用于AI训练",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120114472894eaac2b&s=b",
+          "src": "新浪财经",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201142210b6a3d37f",
+          "time": "2026-12-01 14:21:53",
+          "title": "谷歌2027路线图曝光，要把搜索变成替人办事的私人AI助手",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201142210b6a3d37f&s=b",
+          "src": "格隆汇",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201135315974fa29b",
+          "time": "2026-12-01 13:52:10",
+          "title": "OpenRouter：谷歌模型消费额首次超过Anthropic",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201135315974fa29b&s=b",
+          "src": "格隆汇",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120113464194ea98e6",
+          "time": "2026-12-01 13:46:26",
+          "title": "谷歌Antigravity新条款落地：违规只停权限不封主号，划清第三方调用红线",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120113464194ea98e6&s=b",
+          "src": "格隆汇",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201123712974f8c13",
+          "time": "2026-12-01 12:34:08",
+          "title": "谷歌AI破解3D Hadwiger覆盖猜想 8副本覆盖任意凸体",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201123712974f8c13&s=b",
+          "src": "IT时代网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201122537a716fbd5",
+          "time": "2026-12-01 12:20:37",
+          "title": "谷歌误封账号引发AI工具使用担忧，CEO皮查伊回应",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201122537a716fbd5&s=b",
+          "src": "砍柴网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120112110898d361a3",
+          "time": "2026-12-01 12:05:33",
+          "title": "买份炸鸡结果号没了，谷歌封号“乌龙”引马斯克怒批",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120112110898d361a3&s=b",
+          "src": "砍柴网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN2026120111511294ea752f",
+          "time": "2026-12-01 11:49:00",
+          "title": "谷歌：首席执行官Sundar Pichai减持3705股，税务代扣套现约103.21万美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120111511294ea752f&s=b",
+          "src": "21世纪经济报道",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201114143974f7a32",
+          "time": "2026-12-01 11:40:25",
+          "title": "把撞到行人粘在车头？一个谷歌 2016 年的专利",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201114143974f7a32&s=b",
+          "src": "Ofweek维科网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201112014974f727a",
+          "time": "2026-12-01 11:15:30",
+          "title": "AI或逼近自我进化临界点，英国首相划出红线，谷歌DeepMind CEO表态支持",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201112014974f727a&s=b",
+          "src": "砍柴网",
+          "symbol": "usGOOGL"
+        },
+        {
+          "id": "nesSN20261201105156974f6895",
+          "time": "2026-12-01 10:51:28",
+          "title": "谷歌Android XR眼镜将支持Pixel Watch及Fitbit Air手势操控",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201105156974f6895&s=b",
+          "src": "游戏陀螺",
+          "symbol": "usGOOGL"
+        }
+      ]
+    },
+    "usNVDA": {
+      "name": "英伟达",
+      "news": [
+        {
+          "id": "nesSN20261202085616a4c2f7a5",
+          "time": "2026-12-02 08:56:13",
+          "title": "黄仁勋在闭门问询中错过GTC",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202085616a4c2f7a5&s=b",
+          "src": "金十数据",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202085444b6a517bc",
+          "time": "2026-12-02 08:54:00",
+          "title": "VIX恐慌指数直线跳水！特朗普最新发声",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202085444b6a517bc&s=b",
+          "src": "证券时报网",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208585198d4d360",
+          "time": "2026-12-02 08:51:33",
+          "title": "英伟达推出聚变计算新工具cuPlasma，模拟速度最高提升60倍",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208585198d4d360&s=b",
+          "src": "核聚变商业化",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202085231b6a5170b",
+          "time": "2026-12-02 08:47:30",
+          "title": "英伟达GTC大会迎来年度收官，4位高管将“接棒”发声",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202085231b6a5170b&s=b",
+          "src": "读创客户端",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208483498d4d01a",
+          "time": "2026-12-02 08:45:56",
+          "title": "英伟达：开源 AI 正掀起一场软件界的工业革命",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208483498d4d01a&s=b",
+          "src": "DoNews",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020848129750f39e",
+          "time": "2026-12-02 08:44:23",
+          "title": "英伟达发布 Kyber Galaxy 太空计算系统",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020848129750f39e&s=b",
+          "src": "DoNews",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202090029a71865ca",
+          "time": "2026-12-02 08:44:00",
+          "title": "黄仁勋“复仇”？英伟达据称考虑撤换董事",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202090029a71865ca&s=b",
+          "src": "正商参略",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208423098d4ce36",
+          "time": "2026-12-02 08:40:53",
+          "title": "英伟达推出OpenShell，并免费开放给行业",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208423098d4ce36&s=b",
+          "src": "DoNews",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020846459750f32a",
+          "time": "2026-12-02 08:33:34",
+          "title": "英伟达GPU积压租金跌30%，你的AI账单要变了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020846459750f32a&s=b",
+          "src": "倾刻海外",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020844299750f262",
+          "time": "2026-12-02 08:33:00",
+          "title": "专家访谈：算力出口管制下昇腾950DT替代进展以及DeepSeek、Kimi等头部模型厂商竞争格局分析",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020844299750f262&s=b",
+          "src": "Alpha内参",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020852029750f4e7",
+          "time": "2026-12-02 08:32:05",
+          "title": "英伟达：正与合作伙伴将5000亿美元美国投资转化为美国就业岗位",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020852029750f4e7&s=b",
+          "src": "观点网",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208354094ebe80e",
+          "time": "2026-12-02 08:32:00",
+          "title": "英伟达算力芯片长期合约面临价格回落 虚实几何？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208354094ebe80e&s=b",
+          "src": "e公司",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202085342a4c2f6ec",
+          "time": "2026-12-02 08:30:00",
+          "title": "NVIDIA&UCSD推出SANA-Robot：混合记忆恒定成本，端侧30Hz实时闭环",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202085342a4c2f6ec&s=b",
+          "src": "具身智能观察室",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202085035a4c2f5d7",
+          "time": "2026-12-02 08:30:00",
+          "title": "英伟达RTX 60传有时间表！4个数字炸翻显卡圈：入门卡悬了，玩家却怒吼买不起",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202085035a4c2f5d7&s=b",
+          "src": "图灵边界",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020848449750f3cb",
+          "time": "2026-12-02 08:30:00",
+          "title": "特朗普考虑让美国政府入股英伟达！英伟达宣布：计划与台积电、富士康等，在美国生产最高5000亿美元AI基础设施",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020848449750f3cb&s=b",
+          "src": "浑水报告",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202083041a4c2efe4",
+          "time": "2026-12-02 08:23:19",
+          "title": "美股AI芯片板块普遍上涨，超威半导体涨8.40%丨美股复盘",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202083041a4c2efe4&s=b",
+          "src": "21世纪经济报道",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202082543b6a50ee8",
+          "time": "2026-12-02 08:23:15",
+          "title": "黄仁勋缺席华盛顿GTC，英伟达高管力推“14天建成数据中心”",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202082543b6a50ee8&s=b",
+          "src": "第一财经",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208313698d4cae2",
+          "time": "2026-12-02 08:21:37",
+          "title": "英伟达放大招！从太空算力到AI智能体，还有5000亿美元制造计划！",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208313698d4cae2&s=b",
+          "src": "芯智讯",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202082321a7185a1e",
+          "time": "2026-12-02 08:18:00",
+          "title": "美国政府考虑入股英伟达，科技股力撑标普三连涨，10年期美债收益率大涨，原油大涨",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202082321a7185a1e&s=b",
+          "src": "华尔街见闻",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202082207a71859bd",
+          "time": "2026-12-02 08:15:00",
+          "title": "英伟达：计划明年发射！",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202082207a71859bd&s=b",
+          "src": "青岛日报",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020815239750e9d5",
+          "time": "2026-12-02 08:13:44",
+          "title": "国产算力迎新的催化！ DeepSeek开源生产级昇腾推理代码 英伟达加码5000亿美元AI基建",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020815239750e9d5&s=b",
+          "src": "新华财经",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202081545b6a50c2a",
+          "time": "2026-12-02 08:13:17",
+          "title": "英伟达将携手鸿海在美生产模块化AI计算单元，预计明年年初交付",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202081545b6a50c2a&s=b",
+          "src": "界面新闻",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202082505b6a50eb8",
+          "time": "2026-12-02 08:12:19",
+          "title": "英伟达、Cerebras 联手：GB300 处理提示词、CS-3 生成 Token",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202082505b6a50eb8&s=b",
+          "src": "算力之家",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202065216a4c2d43e",
+          "time": "2026-12-02 08:07:58",
+          "title": "英伟达GTC前连发15条公告！算力链再迎催化 13股获资金加仓(名单)",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202065216a4c2d43e&s=b",
+          "src": "东方财富研究中心",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202082920b6a50ff0",
+          "time": "2026-12-02 08:03:26",
+          "title": "黄仁勋国会闭门听证开场声明",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202082920b6a50ff0&s=b",
+          "src": "芯光智研",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202080505a71854a4",
+          "time": "2026-12-02 08:02:41",
+          "title": "黄仁勋首次缺席GTC，英伟达照样放大招！旗舰开源模型更新，吞吐量最高达5倍",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202080505a71854a4&s=b",
+          "src": "量子位",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120205071398d49a5c",
+          "time": "2026-12-02 08:02:16",
+          "title": "Token价格暴跌施压新型云服务商，半导体股恐受抛售波及",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120205071398d49a5c&s=b",
+          "src": "华尔街见闻",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208020094ebde1f",
+          "time": "2026-12-02 08:02:00",
+          "title": "英伟达与Cerebras合作加快AI智能体推理",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208020094ebde1f&s=b",
+          "src": "新浪财经",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202083522b6a511c1",
+          "time": "2026-12-02 08:00:00",
+          "title": "英伟达数十亿美元直接资助矽品精密扩产CoWoS，绕过“下单”进入“出资建线”！",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202083522b6a511c1&s=b",
+          "src": "半导体芯链",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202083745a7185e58",
+          "time": "2026-12-02 07:58:09",
+          "title": "价格领先于叙事？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202083745a7185e58&s=b",
+          "src": "2030FY",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202075949a7185313",
+          "time": "2026-12-02 07:58:00",
+          "title": "中国需要这么多英伟达GPU吗？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202075949a7185313&s=b",
+          "src": "土人观芯",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202075934a4c2e641",
+          "time": "2026-12-02 07:57:18",
+          "title": "财联社12月1日电，英伟达首席财务官表示，没有证据表明AI支出正在见顶，AI企业的计划和增长势头“未受影响”",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202075934a4c2e641&s=b",
+          "src": "科创板日报",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020759349750e52f",
+          "time": "2026-12-02 07:57:18",
+          "title": "财联社12月2日电，亚马逊云服务与英伟达推出搭载Vera Rubin的EC2 P7 UltraServers服务器",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020759349750e52f&s=b",
+          "src": "科创板日报",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208391694ebe937",
+          "time": "2026-12-02 07:56:23",
+          "title": "VIX恐慌指数，直线跳水！特朗普，最新发声",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208391694ebe937&s=b",
+          "src": "券商中国",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020802359750e602",
+          "time": "2026-12-02 07:56:09",
+          "title": "科技股大抛售后，“全球最大资管”转向看涨美股",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020802359750e602&s=b",
+          "src": "华尔街见闻",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120207561694ebdc7b",
+          "time": "2026-12-02 07:54:03",
+          "title": "英伟达为何公开为新云服务商“站台”：AI算力需求走向多云与私有云",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120207561694ebdc7b&s=b",
+          "src": "通信世界",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202075744b6a50681",
+          "time": "2026-12-02 07:53:14",
+          "title": "黄仁勋在闭门问询中错过GTC，英伟达收涨2.7%",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202075744b6a50681&s=b",
+          "src": "第一财经",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120207575998d4c088",
+          "time": "2026-12-02 07:53:13",
+          "title": "英伟达涨2.70%，Anthropic涨4.05%，美股12月开门红纳指涨1.31%，芯片股气势如虹，国际油价飙高",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120207575998d4c088&s=b",
+          "src": "第一财经",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202080138b6a507b8",
+          "time": "2026-12-02 07:50:19",
+          "title": "英伟达联手SpaceX推出太空超算，计划2027年上天",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202080138b6a507b8&s=b",
+          "src": "美股财经社",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202075803b6a506a0",
+          "time": "2026-12-02 07:48:44",
+          "title": "中金：美国AI交易出现调整 出清还是危机？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202075803b6a506a0&s=b",
+          "src": "智通财经",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208024994ebde69",
+          "time": "2026-12-02 07:47:55",
+          "title": "英伟达发布 Kyber Galaxy 太空计算系统",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208024994ebde69&s=b",
+          "src": "IT之家",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208091198d4c440",
+          "time": "2026-12-02 07:44:24",
+          "title": "天风·策略",
+          "url": "国常会加码稳市措施，黄仁勋重回英伟达——产业赛道与主题投资风向标",
+          "src": "0",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202084132a4c2f316",
+          "time": "2026-12-02 07:43:29",
+          "title": "英伟达拉上 Cerebras 做异构推理：GPU 管输入，晶圆芯片管吐字",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202084132a4c2f316&s=b",
+          "src": "时差手册",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120208051798d4c2d6",
+          "time": "2026-12-02 07:43:29",
+          "title": "Infleqtion 把中性原子量子计算机搬进英伟达研究中心",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120208051798d4c2d6&s=b",
+          "src": "时差手册",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN2026120207372094ebd6a4",
+          "time": "2026-12-02 07:35:02",
+          "title": "英伟达GTC重磅发布：从AI推理到太空算力，一场更大的产业革命正在展开",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120207372094ebd6a4&s=b",
+          "src": "奥卡姆剃刀1",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020254349750a708",
+          "time": "2026-12-02 07:33:27",
+          "title": "黄仁勋被“拷问”！特朗普喊话国会：快让他回归工作",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020254349750a708&s=b",
+          "src": "华尔街见闻",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202073340a7184b52",
+          "time": "2026-12-02 07:32:07",
+          "title": "英伟达明年初将发布新一代开放模型，Token吞吐量是前代的5倍",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202073340a7184b52&s=b",
+          "src": "上观新闻",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN202612020744349750e0d0",
+          "time": "2026-12-02 07:30:14",
+          "title": "20万颗英伟达芯片，落子以色列",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202612020744349750e0d0&s=b",
+          "src": "集微网",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202073718a7184c41",
+          "time": "2026-12-02 07:30:14",
+          "title": "688362 ，拟10.08亿受让子公司股权",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202073718a7184c41&s=b",
+          "src": "集微网",
+          "symbol": "usNVDA"
+        },
+        {
+          "id": "nesSN20261202074218b6a501c2",
+          "time": "2026-12-02 07:29:49",
+          "title": "英伟达要在美国造5000亿美元算力，30万个岗位跟着来",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202074218b6a501c2&s=b",
+          "src": "科技江湖",
+          "symbol": "usNVDA"
+        }
+      ]
+    },
+    "usDELL": {
+      "name": "戴尔",
+      "news": [
+        {
+          "id": "nesSN2026120201201094eb8c36",
+          "time": "2026-12-02 01:11:33",
+          "title": "AI服务器涨价背后：头部厂商手握数千亿元订单，但产业链利润分配底层重心仍在芯片端",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120201201094eb8c36&s=b",
+          "src": "每日经济新闻",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026120123174398d4501d",
+          "time": "2026-12-01 23:11:21",
+          "title": "搭建空间智能基础设施：其域创新3DGS解决方案依托戴尔算力赋能BizzTech城市数字孪生",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120123174398d4501d&s=b",
+          "src": "自动化网‌",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026120122312794eb5d9d",
+          "time": "2026-12-01 22:31:27",
+          "title": "戴尔科技盘中异动 急速拉升3.16%报338.77美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120122312794eb5d9d&s=b",
+          "src": "市场透视",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261201145300b6a3ddd2",
+          "time": "2026-12-01 14:19:00",
+          "title": "攻击门槛越来越低，企业的安全防线建设也该换个思路了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201145300b6a3ddd2&s=b",
+          "src": "IT168",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261201135445974fa318",
+          "time": "2026-12-01 13:43:39",
+          "title": "戴尔等服务器厂商交付前集体涨价，创业板算力ETF天弘标的指数盘中大跌超3.5%，换手率超40%为同标的第一",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201135445974fa318&s=b",
+          "src": "每经ETF风向标",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026120111463994ea73a3",
+          "time": "2026-12-01 11:43:23",
+          "title": "前英特尔产品CEO霍尔索斯出任戴尔客户端解决方案集团总裁",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120111463994ea73a3&s=b",
+          "src": "IT时代网",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261201113327974f7745",
+          "time": "2026-12-01 09:59:00",
+          "title": "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201113327974f7745&s=b",
+          "src": "笔吧评测室",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261201092214974f4221",
+          "time": "2026-12-01 09:22:10",
+          "title": "戴尔科技11月30日成交额为35.72亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201092214974f4221&s=b",
+          "src": "市场透视",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261201072941b6a346fa",
+          "time": "2026-12-01 07:26:09",
+          "title": "中信建投",
+          "url": "戴尔上调AI服务器收入指引，黄仁勋重返英伟达",
+          "src": "0",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261201033227b6a3178d",
+          "time": "2026-12-01 03:29:14",
+          "title": "戴尔RTX Spark迷你主机北美开售 配128GB内存",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201033227b6a3178d&s=b",
+          "src": "IT时代网",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026113021330494e98a6b",
+          "time": "2026-11-30 21:28:22",
+          "title": "2028-29年存储过剩是伪命题？KB证券预警：明年AI或将吃掉三成DRAM晶圆产能，客户已锁单到2029",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113021330494e98a6b&s=b",
+          "src": "智通财经网",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026113013301098d1bf9e",
+          "time": "2026-11-30 12:59:00",
+          "title": "王传福体验奥迪旗舰 戴尔复盘AI PC 懂淘赞助XR大会",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113013301098d1bf9e&s=b",
+          "src": "新美联电报",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026113011592394e8bc15",
+          "time": "2026-11-30 11:41:25",
+          "title": "惠普、戴尔：PC市场低迷！内存价格将继续涨价",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113011592394e8bc15&s=b",
+          "src": "电子时代",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026113010351898d185d4",
+          "time": "2026-11-30 10:13:03",
+          "title": "戴尔AI服务器营收增291%，国产算力替代正加速",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113010351898d185d4&s=b",
+          "src": "中国能源网",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026113009105698d16160",
+          "time": "2026-11-30 09:08:06",
+          "title": "进了机房，才见真功夫：第18代Dell PowerEdge的精耕细作之道",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113009105698d16160&s=b",
+          "src": "IT创事记",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261130013235b6a1576c",
+          "time": "2026-11-30 01:32:27",
+          "title": "“特朗普账户”推广遇冷？戴尔称多数受资助账户尚未激活",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130013235b6a1576c&s=b",
+          "src": "格隆汇",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261129200716a4bef67a",
+          "time": "2026-11-29 20:07:15",
+          "title": "AI周观察：GLM-5.4上线，戴尔AI服务器订单积压突破1300亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261129200716a4bef67a&s=b",
+          "src": "国金证券",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112908052494e75864",
+          "time": "2026-11-29 08:00:00",
+          "title": "利润增长266%，戴尔最赚钱的生意已经不是电脑了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112908052494e75864&s=b",
+          "src": "AI芯局",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261129080545974c5f2f",
+          "time": "2026-11-29 07:59:37",
+          "title": "戴尔549亿营收涨103%，HPE单日跌16%：AI服务器卖爆了，谁在替内存厂收钱",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261129080545974c5f2f&s=b",
+          "src": "每日科技解读",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261129072038a713d59e",
+          "time": "2026-11-29 07:18:03",
+          "title": "戴尔在Ignite 2026重申AI PC价值：聚焦人机协同与智能体运行",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261129072038a713d59e&s=b",
+          "src": "DoNews",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261128113643974b6f41",
+          "time": "2026-11-28 11:31:20",
+          "title": "AI服务器卖爆了，但卖服务器的不赚钱了：股价跌一半，市场在清算什么",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261128113643974b6f41&s=b",
+          "src": "钛媒体APP",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112810361698cf4993",
+          "time": "2026-11-28 10:00:00",
+          "title": "戴尔科技集团首席执行官迈克尔·戴尔：从宿舍一千美元，不造芯片不训大模型，他成了AI热潮的接单人丨【商业人物档案】",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112810361698cf4993&s=b",
+          "src": "投资者网-思维财经",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261128092205a4bd5f3f",
+          "time": "2026-11-28 09:21:55",
+          "title": "戴尔科技11月27日成交额为28.85亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261128092205a4bd5f3f&s=b",
+          "src": "市场透视",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261128080112b69f7435",
+          "time": "2026-11-28 07:07:00",
+          "title": "多付500万美元锁定价格，交货前戴尔还要再加六千多万美元：创纪录的一季，卖给普通消费者的电脑，收入却比去年少了15%",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261128080112b69f7435&s=b",
+          "src": "财情休息室",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261127231634a71254be",
+          "time": "2026-11-27 22:32:06",
+          "title": "戴尔联想签约后加价45%，5.49亿订单先掏7000万｜真创超级智能",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127231634a71254be&s=b",
+          "src": "真创汇RealityCheck",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261127224800974ac686",
+          "time": "2026-11-27 20:31:00",
+          "title": "瑞士银行维持戴尔科技持有评级，下调目标价至365美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127224800974ac686&s=b",
+          "src": "富途资讯",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261127173111a4bc5df1",
+          "time": "2026-11-27 17:30:28",
+          "title": "财联社11月27日电，戴尔盘前股价大涨7.1%、慧与上扬5.5%、SMCI上涨5.8%。",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127173111a4bc5df1&s=b",
+          "src": "财联社",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112713255894e4e805",
+          "time": "2026-11-27 13:03:58",
+          "title": "美出口新规波及英伟达东南亚服务器发货",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112713255894e4e805&s=b",
+          "src": "ITBEAR科技资讯",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261127105355a4bbc545",
+          "time": "2026-11-27 10:44:41",
+          "title": "【BT财报瞬析】戴尔单季狂揽602亿AI订单，积压订单创1323亿美元纪录",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127105355a4bbc545&s=b",
+          "src": "BT财经",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261127073754a4bb7cb0",
+          "time": "2026-11-27 07:20:36",
+          "title": "英伟达：暂停东南亚4国发货！",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127073754a4bb7cb0&s=b",
+          "src": "格隆汇",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126225740974909db",
+          "time": "2026-11-26 22:57:34",
+          "title": "AI服务器订单爆了，四巨头业绩狂飙，成本与交付成新考题",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126225740974909db&s=b",
+          "src": "中国城市报",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126221621b69d32ba",
+          "time": "2026-11-26 22:03:19",
+          "title": "英伟达，突传大消息",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126221621b69d32ba&s=b",
+          "src": "CVer",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112621472394e3ecb2",
+          "time": "2026-11-26 21:00:02",
+          "title": "一图速览戴尔科技今日评级，最高看至700美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112621472394e3ecb2&s=b",
+          "src": "富途资讯",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN202611261629209748810d",
+          "time": "2026-11-26 16:28:41",
+          "title": "英伟达已要求其制造合作伙伴停止向四个东南亚国家运送服务器",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202611261629209748810d&s=b",
+          "src": "财联社",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126161650b69cb15f",
+          "time": "2026-11-26 16:05:00",
+          "title": "突发断供！英伟达暂停向东南亚四国发货芯片 戴尔、超微电脑已通知买家",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126161650b69cb15f&s=b",
+          "src": "Ofweek光电信息网",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126155846974874b1",
+          "time": "2026-11-26 15:56:47",
+          "title": "HPE 暴跌、戴尔超预期：AI 服务器下半场，谁能赚到钱？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126155846974874b1&s=b",
+          "src": "麦 Town 投研",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126173934a7102151",
+          "time": "2026-11-26 15:53:16",
+          "title": "分析师如何看待戴尔财报：业肯定其优秀业绩，但怀疑AI投资能否取得对应汇报",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126173934a7102151&s=b",
+          "src": "新浪财经",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126142854a70fd857",
+          "time": "2026-11-26 14:14:40",
+          "title": "戴尔 AI订单积压1323亿美元，字节推出“小豆”，傲意科技完成数亿元D轮融资",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126142854a70fd857&s=b",
+          "src": "思聪网",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126151057974860aa",
+          "time": "2026-11-26 14:12:00",
+          "title": "戴尔AI服务器积压订单，创历史新高",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126151057974860aa&s=b",
+          "src": "上海证券报",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112613163098cc2128",
+          "time": "2026-11-26 12:40:07",
+          "title": "戴尔第三财季营收达549亿美元 AI服务器业务增长显著",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112613163098cc2128&s=b",
+          "src": "ITBEAR科技资讯",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112611360294e310d4",
+          "time": "2026-11-26 11:34:54",
+          "title": "惠普、戴尔：2027年内存价格将继续上涨，PC市场低迷",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112611360294e310d4&s=b",
+          "src": "爱集微",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126112259b69c4a7e",
+          "time": "2026-11-26 11:22:32",
+          "title": "巴克莱：戴尔FQ3业绩大幅超预期，维持“等权重”评级",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126112259b69c4a7e&s=b",
+          "src": "格隆汇",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126104736a70f8e35",
+          "time": "2026-11-26 10:33:09",
+          "title": "感恩节｜戴尔科技集团公布2027财年第三季度财务报告",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126104736a70f8e35&s=b",
+          "src": "戴尔科技集团",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112610230194e2f444",
+          "time": "2026-11-26 10:22:42",
+          "title": "摩根士丹利：业绩支撑联想集团估值倍数逐步向戴尔靠拢 重申\"增持\"评级",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112610230194e2f444&s=b",
+          "src": "格隆汇",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126092211a4b9e90d",
+          "time": "2026-11-26 09:22:05",
+          "title": "戴尔科技11月25日成交额为75.31亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126092211a4b9e90d&s=b",
+          "src": "市场透视",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN2026112609203798cbca44",
+          "time": "2026-11-26 09:03:20",
+          "title": "AI数据中心热潮持续，戴尔上调全年业绩预期",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112609203798cbca44&s=b",
+          "src": "亿恩网",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126083736b69c07eb",
+          "time": "2026-11-26 08:30:10",
+          "title": "算力“利空砸盘”：先有企业Token使用增速放缓传言，随后爆出SpaceX下调Blackwell GPU价格“多达1/3”",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126083736b69c07eb&s=b",
+          "src": "华尔街见闻",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126082219b69c0326",
+          "time": "2026-11-26 08:15:04",
+          "title": "业绩超预期难阻股价下跌！戴尔科技盈利见顶担忧升温 遭多家投行下调目标价",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126082219b69c0326&s=b",
+          "src": "智通财经",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261126081457b69c011f",
+          "time": "2026-11-26 08:03:46",
+          "title": "AI服务器订单堆到1323亿美元，戴尔这份财报里，藏着你的电脑涨价通知",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126081457b69c011f&s=b",
+          "src": "倾刻海外",
+          "symbol": "usDELL"
+        },
+        {
+          "id": "nesSN20261125223520974742c8",
+          "time": "2026-11-25 22:35:00",
+          "title": "戴尔科技PE跌破三年低位，AI服务器营收暴增291%难挡利润担忧",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261125223520974742c8&s=b",
+          "src": "智选洞察",
+          "symbol": "usDELL"
+        }
+      ]
+    },
+    "hk09992": {
+      "name": "泡泡玛特",
+      "news": [
+        {
+          "id": "nesSN2026120121341294eb4a08",
+          "time": "2026-12-01 18:52:00",
+          "title": "情绪消费大爆发，谁能活过未来三年？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120121341294eb4a08&s=b",
+          "src": "黑鲸新消费",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261201181627a7177734",
+          "time": "2026-12-01 18:06:52",
+          "title": "12月1日港股家庭电器及用品行业沽空数据盘点，创科实业、泡泡玛特、海尔智家沽空金额位居行业前三",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201181627a7177734&s=b",
+          "src": "证券之星APP",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261201182225b6a42eed",
+          "time": "2026-12-01 18:00:00",
+          "title": "2026毛绒玩具权势榜TOP10发布：泡泡玛特、jELLYCAT之外，行业还有哪些新解法？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201182225b6a42eed&s=b",
+          "src": "玩具前沿",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261201172710b6a41ab6",
+          "time": "2026-12-01 17:26:25",
+          "title": "财联社12月1日电，泡泡玛特12月1日回购了价值3870万港元的股份。",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201172710b6a41ab6&s=b",
+          "src": "财联社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026120116364794ead8e6",
+          "time": "2026-12-01 16:30:51",
+          "title": "每日卖空追踪",
+          "url": "泡泡玛特 12月01日卖空量成交46.54万股，卖空比例为11.63%",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261201162206974fda8d",
+          "time": "2026-12-01 16:16:00",
+          "title": "泡泡玛特12月01日遭主力抛售2717.7万元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201162206974fda8d&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026120115255894eaba56",
+          "time": "2026-12-01 12:15:00",
+          "title": "泡泡玛特最大对手，IPO悬了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120115255894eaba56&s=b",
+          "src": "野草新消费",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026120109411894ea42a0",
+          "time": "2026-12-01 09:30:28",
+          "title": "泡泡玛特11月30日遭南向资金减持44.60万股",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120109411894ea42a0&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261201090531a716ae4f",
+          "time": "2026-12-01 09:03:13",
+          "title": "港股股票回购一览：88只个股获公司回购",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201090531a716ae4f&s=b",
+          "src": "每日经济新闻",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261201003830b6a2f289",
+          "time": "2026-12-01 00:30:49",
+          "title": "名创优品越卖越贵，叶国富失算了？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201003830b6a2f289&s=b",
+          "src": "投行圈子",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026113021154294e98456",
+          "time": "2026-11-30 19:08:02",
+          "title": "玩具日报",
+          "url": "潮玩港股企业月内集中回购；英国玩具市场销售额同比增长13%",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130200431a715ec64",
+          "time": "2026-11-30 19:00:00",
+          "title": "EDC 潮玩破圈：从指尖陀螺到赛博文玩，男性收藏圈层崛起",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130200431a715ec64&s=b",
+          "src": "潮玩观察社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130200425a4c07b57",
+          "time": "2026-11-30 19:00:00",
+          "title": "TikTok 开箱引爆全球，中国潮玩出海，已经不靠低价铺货",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130200425a4c07b57&s=b",
+          "src": "潮玩观察社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130180521974e4894",
+          "time": "2026-11-30 17:40:52",
+          "title": "泡泡玛特在港交所公告，今日耗资5865.28万港元回购42万股股份，回购价格区间为每股138.2港元-140.7港元，本次回购股份拟用于注销",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130180521974e4894&s=b",
+          "src": "财联社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026113017154898d21313",
+          "time": "2026-11-30 17:03:56",
+          "title": "泡泡玛特国际集团有限公司回购涉资5865.28万港元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113017154898d21313&s=b",
+          "src": "金吾财讯",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130165507a4c034c5",
+          "time": "2026-11-30 16:30:46",
+          "title": "每日卖空追踪",
+          "url": "泡泡玛特 11月30日卖空量成交85.08万股，卖空比例为12.89%",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130163449a4c02b5a",
+          "time": "2026-11-30 16:24:00",
+          "title": "商圈里的“新面孔”——中国品牌竞逐全球消费市场",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130163449a4c02b5a&s=b",
+          "src": "新华社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026113016463394e92078",
+          "time": "2026-11-30 16:15:48",
+          "title": "泡泡玛特11月30日主力净流出3133.2万元 散户资金买入",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113016463394e92078&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130152354b6a230ce",
+          "time": "2026-11-30 15:06:55",
+          "title": "一张卡1650万美元：盲盒降温，集换式卡牌游戏成新“印钞机”",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130152354b6a230ce&s=b",
+          "src": "Tech星球",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130094349a4bf9728",
+          "time": "2026-11-30 09:30:35",
+          "title": "南向资金11月27日净卖出泡泡玛特61.68万股 连续3日减持",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130094349a4bf9728&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261130090219974d7f2e",
+          "time": "2026-11-30 09:00:01",
+          "title": "如何用好人工智能打造新型消费？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130090219974d7f2e&s=b",
+          "src": "中金在线",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261129210054974cf74e",
+          "time": "2026-11-29 20:41:47",
+          "title": "为什么年轻人的二级市场，都在崩盘",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261129210054974cf74e&s=b",
+          "src": "20社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261129125241a4bea270",
+          "time": "2026-11-29 12:35:09",
+          "title": "LABUBU等超人气IP齐聚纽约 主题花车首次化身音乐舞台",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261129125241a4bea270&s=b",
+          "src": "封面新闻",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261128150552b69fcfd4",
+          "time": "2026-11-28 15:00:00",
+          "title": "净赚44亿，卡牌之王IPO悬了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261128150552b69fcfd4&s=b",
+          "src": "IPO最前言",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127221129974aba8e",
+          "time": "2026-11-27 20:18:59",
+          "title": "六大玩具巨头起诉拼多多；TargetQ3销售额同比增长7.1%；MEGA JUST DIMOO 童年玩伴上新",
+          "url": "一周谷子潮玩大事件",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127234945a7125dbc",
+          "time": "2026-11-27 19:00:00",
+          "title": "潮玩品牌售后体系大升级：断件、掉漆、品控瑕疵，行业统一售后标准正在探索",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127234945a7125dbc&s=b",
+          "src": "潮玩观察社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026112718442598ce5505",
+          "time": "2026-11-27 18:41:55",
+          "title": "玩具日报",
+          "url": "泡泡玛特诉格物致品等著作权侵权；美国纽约州宣布封杀AI聊天玩具",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127225839974aca08",
+          "time": "2026-11-27 18:13:11",
+          "title": "收益腰斩、新品破发、黄牛离场，泡泡玛特走下神坛",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127225839974aca08&s=b",
+          "src": "新浪新消费",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127182836a711ee3d",
+          "time": "2026-11-27 17:15:52",
+          "title": "品位消费时代来临，泡泡玛特、山姆、奥乐齐、金粒门都在做同一动作",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127182836a711ee3d&s=b",
+          "src": "商业观察家",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127182602a711ed13",
+          "time": "2026-11-27 17:05:28",
+          "title": "名创优品，抢起了泡泡玛特的生意",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127182602a711ed13&s=b",
+          "src": "电商在线",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127163642b69e7108",
+          "time": "2026-11-27 16:30:48",
+          "title": "每日卖空追踪",
+          "url": "泡泡玛特 11月27日卖空量成交83.64万股，卖空比例为12.73%",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127161602a711b92e",
+          "time": "2026-11-27 16:15:20",
+          "title": "泡泡玛特11月27日主力净流入3621.6万元 散户资金抛售",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127161602a711b92e&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026112716411398ce2443",
+          "time": "2026-11-27 16:13:59",
+          "title": "【券商聚焦】方正证券：纸质短剧处早期探索阶段，AIGC放大新赛道概率",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112716411398ce2443&s=b",
+          "src": "金吾财讯",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026112713570594e4f379",
+          "time": "2026-11-27 13:13:43",
+          "title": "消费级AI硬件，大潮已至",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112713570594e4f379&s=b",
+          "src": "商学院",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127130348a4bbf284",
+          "time": "2026-11-27 13:03:48",
+          "title": "泡泡玛特盘中异动 快速上涨3.04%",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127130348a4bbf284&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127120628a4bbde6d",
+          "time": "2026-11-27 12:06:20",
+          "title": "轻工制造行业2027年度策略：行业磨底大浪淘沙，优质标的逆势突围",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127120628a4bbde6d&s=b",
+          "src": "中国银河",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN202611271156239749ce60",
+          "time": "2026-11-27 11:34:27",
+          "title": "交易员 3X Long Labubu：金价重返 3500 美元后已小仓位重新做多黄金白银",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202611271156239749ce60&s=b",
+          "src": "链捕手",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127124556a4bbeca4",
+          "time": "2026-11-27 11:30:00",
+          "title": "泡泡玛特和瑞幸，盯上同一块蛋糕？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127124556a4bbeca4&s=b",
+          "src": "市井财经",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127094158b69dcf63",
+          "time": "2026-11-27 09:30:31",
+          "title": "泡泡玛特11月26日遭南向资金减持30.00万股",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127094158b69dcf63&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261127090256b69dbf72",
+          "time": "2026-11-27 09:02:56",
+          "title": "港股股票回购一览：122只个股获公司回购",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127090256b69dbf72&s=b",
+          "src": "第一财经",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261128010328b69f1fa6",
+          "time": "2026-11-27 07:08:27",
+          "title": "卡牌行业深度：从爆款驱动到长线运营，TCG生态打开赛道增长空间",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261128010328b69f1fa6&s=b",
+          "src": "广发证券研究",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261126211913a4baf5b2",
+          "time": "2026-11-26 19:00:00",
+          "title": "潮玩供应链大迁徙：越南、印尼工厂承接代工，国内工厂转向高端原型研发",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126211913a4baf5b2&s=b",
+          "src": "潮玩观察社",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261126201741a7105da6",
+          "time": "2026-11-26 18:02:00",
+          "title": "玩具日报",
+          "url": "创源股份收购酷乐潮玩31家门店；泡泡玛特潮玩IP融入航空出行场景",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261126174330b69cd1b8",
+          "time": "2026-11-26 17:43:26",
+          "title": "2026年动漫衍生品行业：现状、格局、痛点、趋势与调研解析",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126174330b69cd1b8&s=b",
+          "src": "中研网",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026112617432397489b81",
+          "time": "2026-11-26 17:33:34",
+          "title": "泡泡玛特国际集团有限公司11月26日回购涉资4,431.26万港元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112617432397489b81&s=b",
+          "src": "金吾财讯",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261126180303a71029a7",
+          "time": "2026-11-26 17:06:11",
+          "title": "关注历史经典产业｜景德镇：千年窑火“烧”出千亿级陶瓷产业",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126180303a71029a7&s=b",
+          "src": "新华社新闻",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026112616370294e37b29",
+          "time": "2026-11-26 16:30:49",
+          "title": "每日卖空追踪",
+          "url": "泡泡玛特 11月26日卖空量成交27.58万股，卖空比例为8.47%",
+          "src": "0",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026112616242698cc6738",
+          "time": "2026-11-26 16:15:50",
+          "title": "泡泡玛特11月26日收涨0.29% 主力资金逆市抛售",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112616242698cc6738&s=b",
+          "src": "市场透视",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN2026112614185194e3455d",
+          "time": "2026-11-26 14:10:00",
+          "title": "Labubu、Chiikawa带火淘宝：韩国月活首破百万，增速93.9%登顶第一",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112614185194e3455d&s=b",
+          "src": "电商派",
+          "symbol": "hk09992"
+        },
+        {
+          "id": "nesSN20261126111824a4ba1ab0",
+          "time": "2026-11-26 11:17:35",
+          "title": "胖东来守心，泡泡玛特求变，维密转身",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126111824a4ba1ab0&s=b",
+          "src": "消费财眼",
+          "symbol": "hk09992"
+        }
+      ]
+    },
+    "hk00700": {
+      "name": "腾讯",
+      "news": [
+        {
+          "id": "nesSN2026120121323598d42e3c",
+          "time": "2026-12-01 18:56:03",
+          "title": "腾讯AI助手小微10年后能创造多少收入？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120121323598d42e3c&s=b",
+          "src": "求真Investor",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026120115511694eac57d",
+          "time": "2026-12-01 15:34:29",
+          "title": "中信建投：看好国产高性价比模型，关注腾讯及智谱",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120115511694eac57d&s=b",
+          "src": "金吾财讯",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026120113312398d379cc",
+          "time": "2026-12-01 13:28:09",
+          "title": "高盛：2027年恒指潜在上升空间约20% 关注互联网及银行股",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120113312398d379cc&s=b",
+          "src": "金融界",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026120110000598d331ba",
+          "time": "2026-12-01 10:00:04",
+          "title": "腾讯控股盘中异动 股价大跌3.01%",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120110000598d331ba&s=b",
+          "src": "市场透视",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261130083732974d7871",
+          "time": "2026-12-01 09:16:41",
+          "title": "浙商传媒互联网：关注腾讯、阿里巴巴等权重股的超跌反弹机会",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130083732974d7871&s=b",
+          "src": "寻找涨婷",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026120108234994ea261f",
+          "time": "2026-12-01 08:38:52",
+          "title": "中国银河：关注港股基本面稳固的头部互联网平台",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120108234994ea261f&s=b",
+          "src": "中国银河",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026120100455498d2a75b",
+          "time": "2026-12-01 07:09:36",
+          "title": "华尔街知名投资人迈克尔·巴里连续加仓港股 买入腾讯控股等三只股票",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026120100455498d2a75b&s=b",
+          "src": "观点新媒体",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026113020303098d25b29",
+          "time": "2026-11-30 20:29:56",
+          "title": "11月北水都买了什么？抢筹中芯国际逾68亿港元，加仓腾讯超56亿港元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113020303098d25b29&s=b",
+          "src": "富途资讯",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261130190036974e5e1a",
+          "time": "2026-11-30 18:51:33",
+          "title": "腾讯发布AI原生语音助手Chatterfly，口述内容结合场景整理成稿",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130190036974e5e1a&s=b",
+          "src": "华尔街见闻",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261130132443974ddfc1",
+          "time": "2026-11-30 13:24:43",
+          "title": "全国工商联在京召开民营企业加强基础研究座谈会，腾讯集团等公司参会",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130132443974ddfc1&s=b",
+          "src": "界面",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261130082154a714ecad",
+          "time": "2026-11-30 10:39:32",
+          "title": "广发证券：应用侧关注度提升 关注具备入口与生态优势的腾讯、阿里巴巴",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261130082154a714ecad&s=b",
+          "src": "广发证券",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026113009105598d1615f",
+          "time": "2026-11-30 09:07:20",
+          "title": "腾讯AI赛马：WorkBuddy已立",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113009105598d1615f&s=b",
+          "src": "量子位",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026113007164198d141df",
+          "time": "2026-11-30 07:48:12",
+          "title": "腾讯商业变革观察：两台印钞机，两种转速",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113007164198d141df&s=b",
+          "src": "黎大卫的投资研究室",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026113020241494e9727d",
+          "time": "2026-11-30 00:00:00",
+          "title": "新华时论：腾讯强调危机感值得思考，优势之外仍有新的答案等待寻找",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026113020241494e9727d&s=b",
+          "src": "交汇点新闻",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112919241594e7e0ad",
+          "time": "2026-11-29 19:26:24",
+          "title": "国联民生：基本面强韧性 看好腾讯后续AI产品及基模加速落地",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112919241594e7e0ad&s=b",
+          "src": "国联民生证券股份有限公司",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112619360294e3bf22",
+          "time": "2026-11-29 11:05:07",
+          "title": "腾讯WorkBuddy日活突破1000万：AI Agent开始进入商业兑现期",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112619360294e3bf22&s=b",
+          "src": "港股研究社",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261127163236b69e6f0e",
+          "time": "2026-11-28 10:21:34",
+          "title": "交银国际：腾讯控股目标价488港元，维持“买入”评级",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127163236b69e6f0e&s=b",
+          "src": "交银国际",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112711304698cdad51",
+          "time": "2026-11-27 11:00:02",
+          "title": "腾讯发布新一代3D大模型，Hy3D 3.6来了！",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112711304698cdad51&s=b",
+          "src": "腾讯",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261127052254a4bb5f58",
+          "time": "2026-11-27 08:28:19",
+          "title": "腾讯AI制药研究成果登上《Nature》主刊 两大领域取得突破",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261127052254a4bb5f58&s=b",
+          "src": "华尔街见闻",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112618123498cc8e83",
+          "time": "2026-11-26 18:12:10",
+          "title": "南下资金净卖出港股213.51亿港元 腾讯获逆势加仓",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112618123498cc8e83&s=b",
+          "src": "格隆汇",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112617422998cc8369",
+          "time": "2026-11-26 17:42:03",
+          "title": "腾讯混元开源草稿模型DFly2 Hy4 flash提速最高4.2倍",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112617422998cc8369&s=b",
+          "src": "人工智能日报网",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112616251194e3767c",
+          "time": "2026-11-26 16:15:55",
+          "title": "腾讯控股11月26日获主力加仓7663.3万元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112616251194e3767c&s=b",
+          "src": "市场透视",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112610380197480462",
+          "time": "2026-11-26 10:49:21",
+          "title": "高盛重磅预测！恒科指一度涨4%，为何港股被上调至超配？",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112610380197480462&s=b",
+          "src": "腾讯自选股综合",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112610400498cbecaa",
+          "time": "2026-11-26 10:39:07",
+          "title": "腾讯控股涨近3% 大股东Prosus称非常看好腾讯前景",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112610400498cbecaa&s=b",
+          "src": "金吾资讯",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN202611260937289747e964",
+          "time": "2026-11-26 09:05:00",
+          "title": "从腾讯AI到AI腾讯",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN202611260937289747e964&s=b",
+          "src": "新莓公众号",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN2026112516154794e1ab11",
+          "time": "2026-11-25 16:15:17",
+          "title": "腾讯控股11月25日收跌1.23% 主力资金逆市抢筹",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN2026112516154794e1ab11&s=b",
+          "src": "市场透视",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261125092659974622e7",
+          "time": "2026-11-25 09:03:18",
+          "title": "增持京东、腾讯、比亚迪，“大空头”迈克尔·伯里看多中国资产",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261125092659974622e7&s=b",
+          "src": "投资者内参",
+          "symbol": "hk00700"
+        },
+        {
+          "id": "nesSN20261125080418b69a3b88",
+          "time": "2026-11-25 08:24:57",
+          "title": "误译降43%：腾讯翻译模型开源了",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261125080418b69a3b88&s=b",
+          "src": "国货崛起",
+          "symbol": "hk00700"
+        }
+      ]
+    },
+    "usBRK.B": {
+      "name": "伯克希尔",
+      "news": [
+        {
+          "id": "nesSN20261202065221b6a4f4a2",
+          "time": "2026-12-02 07:03:35",
+          "title": "“股神”巴菲特逝世，享年96岁",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261202065221b6a4f4a2&s=b",
+          "src": "腾讯自选股",
+          "symbol": "usBRK.B"
+        },
+        {
+          "id": "nesSN20261201091753a716b36c",
+          "time": "2026-12-01 09:17:50",
+          "title": "伯克希尔B11月30日成交额为42.38亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261201091753a716b36c&s=b",
+          "src": "市场透视",
+          "symbol": "usBRK.B"
+        },
+        {
+          "id": "nesSN20261128091748b69f8702",
+          "time": "2026-11-28 09:17:40",
+          "title": "伯克希尔B11月27日成交额为14.44亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261128091748b69f8702&s=b",
+          "src": "市场透视",
+          "symbol": "usBRK.B"
+        },
+        {
+          "id": "nesSN20261126091756a4b9e777",
+          "time": "2026-11-26 09:17:52",
+          "title": "伯克希尔B11月25日成交额为25.00亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261126091756a4b9e777&s=b",
+          "src": "市场透视",
+          "symbol": "usBRK.B"
+        },
+        {
+          "id": "nesSN20261125091757b69a5282",
+          "time": "2026-11-25 09:17:50",
+          "title": "伯克希尔B11月24日成交额为23.35亿美元",
+          "url": "https://gu.qq.com/resources/shy/news/detail-v2/index.html#/index?id=nesSN20261125091757b69a5282&s=b",
+          "src": "市场透视",
+          "symbol": "usBRK.B"
+        }
+      ]
+    }
+  }
+}
